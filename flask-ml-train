@@ -1,0 +1,6 @@
+flask-ml-train/
+├── train.py
+├── requirements.txt
+└── .github/
+    └── workflows/
+        └── train.yaml
